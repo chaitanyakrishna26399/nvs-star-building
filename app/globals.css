@@ -4,29 +4,29 @@
 
 @custom-variant dark (&:is(.dark *));
 
-:root { color-scheme: light; --background: #ffffff; --foreground: #1b2f7e; --radius: 0.75rem; }
+:root { color-scheme: light; --background: #ffffff; --foreground: #051c6f; --radius: 0.75rem; }
 @theme inline { --color-background: var(--background); --color-foreground: var(--foreground); --radius-sm: calc(var(--radius) * 0.6); --radius-md: calc(var(--radius) * 0.8); --radius-lg: var(--radius); --radius-xl: calc(var(--radius) * 1.4); }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
 body { margin: 0; background: var(--background); color: var(--foreground); font-family: Arial, Helvetica, sans-serif; }
 a { text-decoration: none; }
-.nav-link { display: inline-flex; align-items: center; gap: 3px; color: #1b2f7e; transition: color .2s; }
-.nav-link:hover, .nav-link.active { color: #f5a21b; }
-.nav-link.active { border-bottom: 2px solid #f5a21b; padding-bottom: 25px; padding-top: 27px; }
-.orange-button { display: inline-flex; align-items: center; justify-content: center; gap: 10px; border-radius: 8px; background: #f5a21b; color: white; font-weight: 700; transition: transform .2s, background .2s; }
-.orange-button:hover { background: #de8b0b; transform: translateY(-2px); }
+.nav-link { display: inline-flex; align-items: center; gap: 3px; color: #051c6f; transition: color .2s; }
+.nav-link:hover, .nav-link.active { color: #f09408; }
+.nav-link.active { border-bottom: 2px solid #f09408; padding-bottom: 25px; padding-top: 27px; }
+.orange-button { display: inline-flex; align-items: center; justify-content: center; gap: 10px; border-radius: 8px; background: #f09408; color: white; font-weight: 700; transition: transform .2s, background .2s; }
+.orange-button:hover { background: #d88206; transform: translateY(-2px); }
 .outline-button, .outline-blue-button { display: inline-flex; align-items: center; justify-content: center; gap: 8px; border-radius: 8px; font-weight: 700; }
 .outline-button { border: 1px solid white; color: white; }
-.outline-blue-button { border: 1px solid #1e3f9a; color: #1e3f9a; padding: 12px 18px; font-size: 14px; }
-.section-kicker { display: flex; align-items: center; gap: 12px; color: #1e3f9a; font-size: 12px; font-weight: 800; letter-spacing: .32em; text-transform: uppercase; }
-.section-kicker span { display: inline-block; width: 54px; height: 2px; background: #f5a21b; }
-.section-title { margin-top: 10px; color: #1b2f7e; font-size: clamp(1.75rem, 1.2rem + 2vw, 3rem); font-weight: 800; line-height: 1.12; letter-spacing: -.03em; }
-.section-title span { color: #f5a21b; }
-.product-card { overflow: hidden; border: 1px solid #dce7f3; border-radius: 10px; background: white; box-shadow: 0 4px 16px rgba(27,47,126,.04); transition: transform .2s, box-shadow .2s; }
-.product-card:hover { transform: translateY(-4px); box-shadow: 0 12px 26px rgba(27,47,126,.1); }
+.outline-blue-button { border: 1px solid #01297f; color: #01297f; padding: 12px 18px; font-size: 14px; }
+.section-kicker { display: flex; align-items: center; gap: 12px; color: #01297f; font-size: 12px; font-weight: 800; letter-spacing: .32em; text-transform: uppercase; }
+.section-kicker span { display: inline-block; width: 54px; height: 2px; background: #f09408; }
+.section-title { margin-top: 10px; color: #051c6f; font-size: clamp(1.75rem, 1.2rem + 2vw, 3rem); font-weight: 800; line-height: 1.12; letter-spacing: -.03em; }
+.section-title span { color: #f09408; }
+.product-card { overflow: hidden; border: 1px solid #dce7f3; border-radius: 10px; background: white; box-shadow: 0 4px 16px rgba(5,28,111,.04); transition: transform .2s, box-shadow .2s; }
+.product-card:hover { transform: translateY(-4px); box-shadow: 0 12px 26px rgba(5,28,111,.1); }
 .hero { min-height: 570px; }
 @media (max-width: 640px) { .hero { min-height: 0; } }
-.contact-icon { display: inline-flex; flex-shrink: 0; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 9999px; background: #f5a21b; color: white; }
+.contact-icon { display: inline-flex; flex-shrink: 0; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 9999px; background: #f09408; color: white; }
 
 /* "Why choose us" strip: the list is rendered twice, so sliding it by half its width loops seamlessly. */
 .marquee { overflow: hidden; }
